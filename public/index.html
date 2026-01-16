@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>FEX Clone - Швидкий обмін файлами</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>FEX<span>Clone</span></h1>
+            <p>Надійний обмін файлами за PIN-кодом</p>
+        </header>
+
+        <main>
+            <div class="card upload-section">
+                <h3>Завантажити файл</h3>
+                <div class="drop-zone">
+                    <input type="file" id="fileInput">
+                    <button id="uploadBtn">Відправити</button>
+                </div>
+                <div id="result" class="hidden">
+                    <p>Ваш PIN-код:</p>
+                    <div class="pin-box" id="pinOutput">000000</div>
+                </div>
+            </div>
+
+            <div class="card download-section">
+                <h3>Отримати файл</h3>
+                <input type="text" id="pinInput" placeholder="Введіть 6-значний PIN" maxlength="6">
+                <button id="downloadBtn" class="secondary">Скачати файл</button>
+            </div>
+        </main>
+
+        <footer>
+            <p>Загалом завантажено файлів: <span id="fileCount">0</span></p>
+        </footer>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
